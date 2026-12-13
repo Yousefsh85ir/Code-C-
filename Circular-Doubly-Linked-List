@@ -1,0 +1,24 @@
+# Circular Doubly Linked List (C++)
+
+A complete C++ implementation of a Circular Doubly Linked List from scratch.
+
+## Features
+* Sorted Insertion: Adds new nodes in ascending order automatically.
+* Delete by Value: Removes all occurrences of a specific value from the list.
+* Reverse List: Reverses the circular linked list by swapping next and prev pointers.
+* Josephus Elimination: Simulates the Josephus problem by removing every second node until one remains.
+
+## Concepts Used
+* Object-Oriented Programming (OOP)
+* Pointers and Dynamic Memory Allocation
+* Circular Doubly Linked List Data Structure
+
+---
+## توضیحات فارسی
+پیاده‌سازی کامل لیست پیوندی دوطرفه حلقوی با زبان C++.
+
+ویژگی‌ها:
+* درج مرتب: افزودن گره‌ها به صورت خودکار به ترتیب صعودی.
+* حذف بر اساس مقدار: حذف تمام گره‌هایی که مقدار مشخصی دارند.
+* معکوس کردن لیست: با جابجایی اشاره‌گرهای next و prev.
+* الگوریتم حذف جوزفوس: شبیه‌سازی مسئله جوزفوس با حذف هر گره دوم.
