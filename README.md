@@ -12,4 +12,3 @@ This repository contains my C++ practice projects and data structure implementat
 
 لیست پروژه‌ها:
 *   لیست پیوندی دوطرفه حلقوی: پیاده‌سازی کامل همراه با درج مرتب، معکوس کردن و الگوریتم جوزفوس.
-*   *(به زودی: پروژه‌های جدید)*
